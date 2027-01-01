@@ -1,0 +1,38 @@
+{
+  "name": "aether-pq",
+  "version": "0.1.0",
+  "description": "High-performance Product Quantization + IVF approximate nearest neighbor search in pure TypeScript. Edge & browser ready.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --passWithNoTests || node --test test/*.test.js",
+    "bench": "node --loader ts-node/esm bench/run.ts",
+    "demo": "node demo/run.mjs"
+  },
+  "keywords": [
+    "ann",
+    "approximate-nearest-neighbor",
+    "product-quantization",
+    "ivf",
+    "vector-search",
+    "embedding",
+    "edge-ai",
+    "typescript"
+  ],
+  "author": "shipper-0to1",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
